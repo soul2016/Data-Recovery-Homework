@@ -1,0 +1,68 @@
+{
+  "cluster_size": 512,
+  "total_clusters": 200,
+  "files": [
+    {
+      "name": "photo_contiguous.jpg",
+      "type": "jpeg-contiguous",
+      "size": 8192,
+      "layout": [
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "name": "picture_contiguous.jpg",
+      "type": "jpeg-contiguous",
+      "size": 9728,
+      "layout": [
+        [
+          16,
+          34
+        ]
+      ]
+    },
+    {
+      "name": "logo.png",
+      "type": "png",
+      "size": 512,
+      "layout": [
+        [
+          35,
+          35
+        ]
+      ]
+    },
+    {
+      "name": "photo_fragmented.jpg",
+      "type": "jpeg-bi-fragmented",
+      "size": 7680,
+      "layout": [
+        [
+          36,
+          42
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          44,
+          51
+        ]
+      ],
+      "fragments": [
+        [
+          36,
+          42
+        ],
+        [
+          44,
+          51
+        ]
+      ]
+    }
+  ]
+}

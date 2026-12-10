@@ -1,0 +1,190 @@
+{
+  "tests": {
+    "disk_info_mbr_gpt": {
+      "status": "PASS",
+      "seconds": 0.029,
+      "detail": {
+        "partitions": [
+          {
+            "name": "EFI",
+            "type": "EFI System",
+            "first_lba": 8,
+            "last_lba": 15
+          },
+          {
+            "name": "DATA",
+            "type": "Microsoft basic data",
+            "first_lba": 16,
+            "last_lba": 31
+          }
+        ]
+      }
+    },
+    "fat32_analysis_recovery": {
+      "status": "PASS",
+      "seconds": 0.034,
+      "detail": {
+        "root_entries": 3,
+        "deleted_recovered": 1,
+        "recovered_image_size": [
+          100,
+          80
+        ],
+        "fat": {
+          "free_clusters": 56,
+          "used_clusters": 8,
+          "total_clusters": 64
+        }
+      }
+    },
+    "ntfs_mft_timestomping": {
+      "status": "PASS",
+      "seconds": 0.004,
+      "detail": {
+        "records": 3,
+        "timestomping_flagged": [
+          2
+        ],
+        "reason": "$FN created (2024-01-01 00:00:00+00:00) is EARLIER than $SI created (2026-12-01 09:00:00+00:00) — the file was renamed/moved into this directory after creation, so $FN.created must be >= $SI.created"
+      }
+    },
+    "keyword_hash_search": {
+      "status": "PASS",
+      "seconds": 0.007,
+      "detail": {
+        "keyword_hits": 8,
+        "screened": [
+          [
+            5632,
+            "unknown"
+          ],
+          [
+            8704,
+            "known"
+          ]
+        ]
+      }
+    },
+    "cli_disk_search": {
+      "status": "PASS",
+      "seconds": 0.372,
+      "detail": {
+        "cli": "disk search",
+        "hit_count": 8
+      }
+    },
+    "carve_scan_signatures": {
+      "status": "PASS",
+      "seconds": 0.009,
+      "detail": {
+        "image_size": 102400,
+        "objects": 7,
+        "by_type": {
+          "jpg": 6,
+          "png": 1
+        },
+        "valid": 4
+      }
+    },
+    "carve_bgc_fragmented": {
+      "status": "PASS",
+      "seconds": 2.704,
+      "detail": {
+        "bgc_recovered": 3,
+        "bgc_exact": 3,
+        "naive_recovered": 3,
+        "naive_exact": 2,
+        "gap_removed": 1
+      }
+    },
+    "orphanjpeg_fragment": {
+      "status": "PASS",
+      "seconds": 0.242,
+      "detail": {
+        "runs": 70,
+        "best_run_dc": 1003,
+        "clean_end": false,
+        "rendered_mcus": 167,
+        "preview": "D:\\data\\lesson\\数字取证\\Final_Project\\tests\\datasets\\output\\orphan_preview.png"
+      }
+    },
+    "cmfd_copy_move": {
+      "status": "PASS",
+      "seconds": 2.285,
+      "detail": {
+        "tampered_pairs": 455,
+        "tampered_fraction": 0.29364013671875,
+        "clean_pairs": 444
+      }
+    },
+    "exif_authentication": {
+      "status": "PASS",
+      "seconds": 0.005,
+      "detail": {
+        "clean": {
+          "make": "Canon",
+          "model": "Canon EOS R6",
+          "quant_sig": "6ddfc3aa878a..."
+        },
+        "stripped_suspicious": true
+      }
+    },
+    "ela_splice_detection": {
+      "status": "PASS",
+      "seconds": 0.107,
+      "detail": {
+        "mean_error": 0.92,
+        "high_tiles": 20,
+        "first_tile": {
+          "x": 480,
+          "y": 320,
+          "mean": 5.83
+        }
+      }
+    }
+  },
+  "benchmarks": {
+    "bench_carve_scan": {
+      "seconds": 0.002,
+      "unit": "s for 100 KB image",
+      "detail": {
+        "objects": 7
+      }
+    },
+    "bench_bgc": {
+      "seconds": 2.4776,
+      "unit": "s for fragmented 100 KB image",
+      "detail": {
+        "bgc_time": 2.475,
+        "fast_tests": 11343,
+        "strict_tests": 88
+      }
+    },
+    "bench_cmfd": {
+      "seconds": 1.139,
+      "unit": "s for 512x512 image",
+      "detail": {
+        "pairs": 455
+      }
+    },
+    "bench_fat32": {
+      "seconds": 0.001,
+      "unit": "s for 37 KB volume",
+      "detail": {
+        "image": 37888
+      }
+    },
+    "bench_keyword": {
+      "seconds": 0.0007,
+      "unit": "s for 100 KB image",
+      "detail": {
+        "image_size": 102400
+      }
+    }
+  },
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "total": 11
+  }
+}
