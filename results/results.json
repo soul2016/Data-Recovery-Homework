@@ -2,7 +2,7 @@
   "tests": {
     "disk_info_mbr_gpt": {
       "status": "PASS",
-      "seconds": 0.029,
+      "seconds": 0.465,
       "detail": {
         "partitions": [
           {
@@ -22,7 +22,7 @@
     },
     "fat32_analysis_recovery": {
       "status": "PASS",
-      "seconds": 0.034,
+      "seconds": 0.065,
       "detail": {
         "root_entries": 3,
         "deleted_recovered": 1,
@@ -39,7 +39,7 @@
     },
     "ntfs_mft_timestomping": {
       "status": "PASS",
-      "seconds": 0.004,
+      "seconds": 0.026,
       "detail": {
         "records": 3,
         "timestomping_flagged": [
@@ -50,7 +50,7 @@
     },
     "keyword_hash_search": {
       "status": "PASS",
-      "seconds": 0.007,
+      "seconds": 0.785,
       "detail": {
         "keyword_hits": 8,
         "screened": [
@@ -67,7 +67,7 @@
     },
     "cli_disk_search": {
       "status": "PASS",
-      "seconds": 0.372,
+      "seconds": 12.394,
       "detail": {
         "cli": "disk search",
         "hit_count": 8
@@ -75,7 +75,7 @@
     },
     "carve_scan_signatures": {
       "status": "PASS",
-      "seconds": 0.009,
+      "seconds": 0.063,
       "detail": {
         "image_size": 102400,
         "objects": 7,
@@ -88,7 +88,7 @@
     },
     "carve_bgc_fragmented": {
       "status": "PASS",
-      "seconds": 2.704,
+      "seconds": 4.883,
       "detail": {
         "bgc_recovered": 3,
         "bgc_exact": 3,
@@ -99,7 +99,7 @@
     },
     "orphanjpeg_fragment": {
       "status": "PASS",
-      "seconds": 0.242,
+      "seconds": 0.331,
       "detail": {
         "runs": 70,
         "best_run_dc": 1003,
@@ -110,7 +110,7 @@
     },
     "cmfd_copy_move": {
       "status": "PASS",
-      "seconds": 2.285,
+      "seconds": 3.141,
       "detail": {
         "tampered_pairs": 455,
         "tampered_fraction": 0.29364013671875,
@@ -119,7 +119,7 @@
     },
     "exif_authentication": {
       "status": "PASS",
-      "seconds": 0.005,
+      "seconds": 0.007,
       "detail": {
         "clean": {
           "make": "Canon",
@@ -131,7 +131,7 @@
     },
     "ela_splice_detection": {
       "status": "PASS",
-      "seconds": 0.107,
+      "seconds": 0.151,
       "detail": {
         "mean_error": 0.92,
         "high_tiles": 20,
@@ -152,30 +152,30 @@
       }
     },
     "bench_bgc": {
-      "seconds": 2.4776,
+      "seconds": 2.8712,
       "unit": "s for fragmented 100 KB image",
       "detail": {
-        "bgc_time": 2.475,
+        "bgc_time": 2.869,
         "fast_tests": 11343,
         "strict_tests": 88
       }
     },
     "bench_cmfd": {
-      "seconds": 1.139,
+      "seconds": 1.2555,
       "unit": "s for 512x512 image",
       "detail": {
         "pairs": 455
       }
     },
     "bench_fat32": {
-      "seconds": 0.001,
+      "seconds": 0.0011,
       "unit": "s for 37 KB volume",
       "detail": {
         "image": 37888
       }
     },
     "bench_keyword": {
-      "seconds": 0.0007,
+      "seconds": 0.0008,
       "unit": "s for 100 KB image",
       "detail": {
         "image_size": 102400
