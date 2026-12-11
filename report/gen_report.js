@@ -330,6 +330,11 @@ children.push(P([I("Commit history: scaffold → fsanalysis → carving → orph
 
 // ---------------- document ----------------
 const doc = new Document({
+  creator: "Liu Jiming (202521081302)",
+  lastModifiedBy: "Liu Jiming (202521081302)",
+  title: "dftoolkit: An Educational Digital Forensics Toolkit — Final Course Project",
+  subject: "Digital Forensics Final Report",
+  description: "Final course report for Digital Forensics, Student ID 202521081302.",
   numbering: {
     config: [{
       reference: "bullets",
