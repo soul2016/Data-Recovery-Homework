@@ -293,8 +293,8 @@ children.push(H2("5.4  Performance"));
 children.push(table([
   ["Benchmark", "Workload", "Time", "Notes"],
   ["Signature carving", "100 KB image", "0.002 s", "7 objects found"],
-  ["BGC (full pipeline)", "fragmented 100 KB image", "2.48 s", "11 343 L1 tests, 88 L1.5 tests, 3 exact recoveries"],
-  ["CMFD", "512×512 image, 16×16 blocks step 4", "1.14 s", "≈ 15 000 blocks"],
+  ["BGC (full pipeline)", "fragmented 100 KB image", "2.87 s", "11 343 L1 tests, 88 L1.5 tests, 3 exact recoveries"],
+  ["CMFD", "512×512 image, 16×16 blocks step 4", "1.26 s", "≈ 15 000 blocks"],
   ["FAT32 analysis", "37 KB volume", "0.001 s", "boot + FAT + root directory"],
   ["Keyword search", "100 KB image", "0.001 s", "full-image scan"],
 ], [24, 30, 14, 32]));
@@ -325,7 +325,7 @@ refs.forEach((r) => children.push(new Paragraph({
 })));
 
 children.push(H1("Appendix A  Source Code Repository"));
-children.push(P([T("The complete source code (toolkit, synthetic dataset generator, test suite, benchmark and this report's generation scripts) is version-controlled with Git in ten staged commits. Public repository: "), B("https://github.com/soul2016/Data-Recovery-Homework"), T("  (repository root contains README.md with build and usage instructions).")]));
+children.push(P([T("The complete source code (toolkit, synthetic dataset generator, test suite, benchmark and this report's generation scripts) is version-controlled with Git in 12 commits. Public repository: "), B("https://github.com/soul2016/Data-Recovery-Homework"), T("  (repository root contains README.md with build and usage instructions).")]));
 children.push(P([I("Commit history: scaffold → fsanalysis → carving → orphanjpeg → imgforensics → tests → docs → report.")]));
 
 // ---------------- document ----------------
