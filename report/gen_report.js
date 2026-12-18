@@ -325,8 +325,8 @@ refs.forEach((r) => children.push(new Paragraph({
 })));
 
 children.push(H1("Appendix A  Source Code Repository"));
-children.push(P([T("The complete source code (toolkit, synthetic dataset generator, test suite, benchmark and this report's generation scripts) is version-controlled with Git in seven staged commits. Public repository URL: "), B("https://github.com/<your-username>/dftoolkit"), T("  (final URL as submitted; repository root contains README.md with build and usage instructions).")]));
-children.push(P([I("Commit history: scaffold → fsanalysis → carving → orphanjpeg → imgforensics → tests → docs.")]));
+children.push(P([T("The complete source code (toolkit, synthetic dataset generator, test suite, benchmark and this report's generation scripts) is version-controlled with Git in ten staged commits. Public repository: "), B("https://github.com/soul2016/Data-Recovery-Homework"), T("  (repository root contains README.md with build and usage instructions).")]));
+children.push(P([I("Commit history: scaffold → fsanalysis → carving → orphanjpeg → imgforensics → tests → docs → report.")]));
 
 // ---------------- document ----------------
 const doc = new Document({
